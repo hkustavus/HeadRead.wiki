@@ -1,2 +1,2 @@
 Welcome to the HeadRead wiki! 
-1. task
+Planned functionality can be found under functionality tab on right.
