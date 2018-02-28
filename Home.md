@@ -1,7 +1,6 @@
 Tere tulemast HeadRead(muutmisel) wikisse!
 
-Meie meeskond:
-* Helen Õunapuu
-* Raul Lehesalu
-* Alo Aasmäe
-
+Meeskonna liikmed:
+* Helen Õunapuu - Front-end
+* Raul Lehesalu - Back-end?
+* Alo Aasmäe - Back-end?
