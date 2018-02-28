@@ -1,12 +1,13 @@
-**Kasutatavad kodeerimiskeeled** - (X)HTML, CSS, JavaScript, MYSQL, PHP
-**Kasutatavad tehnoloogiad** - AJAX, XML, 
+**Kasutatavad kodeerimiskeeled** - (X)HTML, CSS, JavaScript, MYSQL, PHP (äkki konkreetsemaid näiteid)
 
-**Meeskonna ja rolli kirjeldus: **
-**Andmebaasid **- Alo ja Raul
-**Back-end** - Alo ja Raul
-**Front-end**- Helen 
-**Dokumentatsioon** - ??? (võiks alumise punktiga koos minna)
-**Jooksvalt kontrollitavate võtete kontroll** - Alo, Raul, Helen
+**Kasutatavad tehnoloogiad** - AJAX, XML
+
+* Meeskonna ja rolli kirjeldus:
+* Andmebaasid - Alo ja Raul
+* Back-end - Alo ja Raul
+* Front-end - Helen 
+* Dokumentatsioon - ??? (võiks alumise punktiga koos minna)
+* Jooksvalt kontrollitavate võtete kontroll - Alo, Raul, Helen
 
 ***
 
