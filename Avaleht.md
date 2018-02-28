@@ -1,3 +1,6 @@
-Teretulemast HeadRead wikisse!
+Tere tulemast HeadRead(muutmisel) wikisse!
 
-Paremalt võite leida HeadRead projektiplaani ja planeeritud funktsionaalsuse.
+Meeskonna liikmed:
+*Helen Õunapuu - Front-end
+*Raul Lehesalu - Back-end?
+*Alo Aasmäe - Back-end?
