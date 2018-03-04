@@ -1,4 +1,4 @@
-**Kasutatavad kodeerimiskeeled** - (X)HTML, CSS, JavaScript, MYSQL, PHP (äkki konkreetsemaid näiteid)
+**Kasutatavad kodeerimiskeeled** - (X)HTML, CSS, JavaScript, MYSQL, PHP 
 
 **Kasutatavad tehnoloogiad** - AJAX, XML
 
