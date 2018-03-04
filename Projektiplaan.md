@@ -6,7 +6,7 @@
 * Andmebaasid - Alo ja Raul
 * Back-end - Alo ja Raul
 * Front-end - Helen 
-* Dokumentatsioon - ??? (võiks alumise punktiga koos minna)
+* Dokumentatsioon - Kõik
 * Jooksvalt kontrollitavate võtete kontroll - Alo, Raul, Helen
 
 ***
