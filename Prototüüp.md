@@ -21,5 +21,5 @@ Sellel lehe on kirjas lehe autorite kontaktandmed, asukoht kaardil ja annetamise
 
 7.KKK (korduma kippuvad küsimused)
 Korduma kippuvad küsimused ja nende vastused
-![KKK](https://cloud.ninata.ga/f/e00b374f0f1e4ba0ab1a/)
+![KKK](https://cloud.ninata.ga/thumbnail/e00b374f0f1e4ba0ab1a/1024/37435469372029246.jpg)
 
