@@ -6,7 +6,7 @@ Automaatselt avatud kui sisse logida. Kui sellelt lehelt ära liikuda, muutub me
 
 3. Raamatu informatsiooni leht 
 Sellele lehele saab, kui mõnel teisel lehel raamatu "alale" (pilt, pealkiri jms) klõpsata
-
+![RaamatuInfo](https://cloud.ninata.ga/thumbnail/6789024bf1c048cb9843/1024/995690586874697292.jpg)
 4. Profiili leht
 Kui valida ülevalt menüüst Kasutaja valik. Siin saab kasutaja muuta oma profiilipilti, andmeid, vaadata statistikat ning valida sobivaid raamatupoode
 
@@ -16,10 +16,10 @@ Kui valida ülevalt menüüst Minu Raamatud valik. Siin näeb kasutaja oma kolme
 6. Väljakutse
 Saab määrata endale lugemisväljakutsed ja nende täitmist jälgida.
 
-6.Kontakt
+7.Kontakt
 Sellel lehe on kirjas lehe autorite kontaktandmed, asukoht kaardil ja annetamise võimalus.
 
-7.KKK (korduma kippuvad küsimused)
+8.KKK (korduma kippuvad küsimused)
 Korduma kippuvad küsimused ja nende vastused
 ![KKK](https://cloud.ninata.ga/thumbnail/e00b374f0f1e4ba0ab1a/1024/37435469372029246.jpg)
 
