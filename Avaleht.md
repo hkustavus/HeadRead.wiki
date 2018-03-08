@@ -2,8 +2,8 @@ Tere tulemast HeadRead(muutmisel) wikisse!
 
 Meeskonna liikmed:
 * Helen Õunapuu - Front-end
-* Raul Lehesalu - Back-end?
-* Alo Aasmäe - Back-end?
+* Raul Lehesalu - Back-end
+* Alo Aasmäe - Back-end (andmebaasid)
 
 [Veebileht](http://46.101.78.158/)
 
