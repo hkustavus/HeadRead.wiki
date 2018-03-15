@@ -1,6 +1,6 @@
 **Kasutatavad kodeerimiskeeled** - (X)HTML, CSS, JavaScript, MYSQL, PHP 
 
-**Kasutatavad tehnoloogiad** - AJAX, XML, AngularJS
+**Kasutatavad tehnoloogiad** - AJAX, XML, Angular
 
 * Meeskonna ja rolli kirjeldus:
 * Andmebaasid - Alo ja Raul
