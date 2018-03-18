@@ -12,7 +12,9 @@ Sisselogimisel võetakse andmebaasist andmed, millal kasutaja sisse logis ning m
 
 ### Interaktiivne ehk rakendusesisene abiinfo
 
-### Automaattteavitus
+### Veebilehel sisu esitamine kaardil
+
+Kasutades Google Maps API'd, on veebilehel näha Google Maps kaarti, millele on märgitud marker kooli asukohaga.
 
 ### Mitmekeelne kasutajaliides
 
