@@ -25,3 +25,11 @@ Veebilehe üleval paremal nurgas on võimalik vahetada veebilehe keelt (inglise 
 ### Autoriseerimine
 
 Kasutajad näevad enda kohta infot alles siis, kui nad on Facebooki kaudu sisse loginud.
+
+### Jooksvad võtted
+
+http://46.101.78.158/index.php
+
+[XHTML validaator](http://validator.w3.org/) leiab 13 viga ja 18 hoiatust.
+Praeguse hinnangu kohaselt tulevad vead facebooki PHP SDK ja Google Maps API kasutamisest ja hetkel ei oska hinnata milline osa neist valepositiivsete alla liigitub ja kas neid võimalik parandada.
+
