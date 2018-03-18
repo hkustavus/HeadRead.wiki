@@ -12,11 +12,15 @@ Sisselogimisel võetakse andmebaasist andmed, millal kasutaja sisse logis ning m
 
 ### Interaktiivne ehk rakendusesisene abiinfo
 
+Pealkirja järele on lisatud abiinfo, mille kaudu on võimalik teada saada projekti edenemisest.
+
 ### Veebilehel sisu esitamine kaardil
 
 Kasutades Google Maps API'd, on veebilehel näha Google Maps kaarti, millele on märgitud marker kooli asukohaga.
 
 ### Mitmekeelne kasutajaliides
+
+Veebilehe üleval paremal nurgas on võimalik vahetada veebilehe keelt (inglise ja eesti keele vahel)
 
 ### Autoriseerimine
 
