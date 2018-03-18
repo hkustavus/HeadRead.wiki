@@ -17,3 +17,5 @@ Sisselogimisel võetakse andmebaasist andmed, millal kasutaja sisse logis ning m
 ### Mitmekeelne kasutajaliides
 
 ### Autoriseerimine
+
+Kasutajad näevad enda kohta infot alles siis, kui nad on Facebooki kaudu sisse loginud.
