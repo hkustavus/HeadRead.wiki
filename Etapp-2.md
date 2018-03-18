@@ -8,6 +8,8 @@ Andmebaasi salvestatakse esmasel Facebooki sisselogimisel kasutaja Facebooki ID,
 
 ### Andmebaasi andmete esitamine
 
+Sisselogimisel võetakse andmebaasist andmed, millal kasutaja sisse logis ning milliselt IP-aadressilt ning kuvab need veebirakeduses,
+
 ### Interaktiivne ehk rakendusesisene abiinfo
 
 ### Automaattteavitus
