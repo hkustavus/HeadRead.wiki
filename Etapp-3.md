@@ -4,7 +4,7 @@ Plaanis
 
 ### CDN failide test
 
-### Automaattteavitus
+### Automaatteavitus
 
 ### Faililaadimisevorm
 
