@@ -18,7 +18,7 @@ Külastajate kohta kogutakse viimane sisselogimise aeg, IP-aadress. Lisaks näid
 ### Jooksvad võtted
 DOCTYPE muutsime XHTML-st HTML5-ks.
 
-Testitud WGA 2.0 AA, HTML5 ja CSS kehtivust ja valideerimisvigu ei esinenud lehekülgedel.
+Testitud WGA 2.0 AA, HTML5 ja CSS kehtivust ja valideerimisvigu ei esinenud lehekülgedel:
 
 http://46.101.78.158/index.php
 
