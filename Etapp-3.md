@@ -1,4 +1,3 @@
-Plaanis
 
 ### Meldimise järel näidatakse lehte, millele kasutaja soovis minna
 Peale sisselogimist suunatakse kasutaja avalehele tagasi.
