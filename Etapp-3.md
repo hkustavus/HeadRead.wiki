@@ -16,9 +16,9 @@ Kasutaja saab teha 5€ annetuse projekti meeskonnale kommi ostmiseks. Annab tea
 Külastajate kohta kogutakse viimane sisselogimise aeg, IP-aadress. Lisaks näidatakse, mitu kasutajat on hetkel keskkonda registreerunud.
 
 ### Jooksvad võtted
-DOCTYPE muutsime XHTML-st HTML5-le.
-Vigu ei esinenud.
-Testitud WGA 2.0 AA, HTML5 ja CSS kehtivust:
+DOCTYPE muutsime XHTML-st HTML5-ks.
+
+Testitud WGA 2.0 AA, HTML5 ja CSS kehtivust ja valideerimisvigu ei esinenud lehekülgedel.
 
 http://46.101.78.158/index.php
 
