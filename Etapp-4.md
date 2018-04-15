@@ -8,7 +8,7 @@ Lisatud võimalus logida sisse kasutades Smart-ID. Paraku on selle võimaluse re
 Varasemalt loodud tooltipi tekst on AJAX ja XML kasutades muudetud hilisemalt laetavaks. Esmakordsel küsimärgile liigutamisel laetakse tooltipi sisu ära ja järgmisel kordadel on see juba olemas (mitte bookmark).
 
 ### Datapush
-Statistika lehele pushitakse nende kasutajate nimed, kes lehele sisse logisid.
+Statistika lehele pushitakse nende kasutajate nimed, kes lehele Facebooki lingi kaudu sisse logisid.
 
 ### Jooksvad võtted
 Koodikohendused: 
