@@ -13,7 +13,7 @@ Statistika lehele pushitakse nende kasutajate nimed, kes lehele sisse logisid.
 ### Jooksvad võtted
 Koodikohendused: 
 * taanded ja jutumärgid ühtlasemaks.
-* navigatsiooniriba js koos html-ist välja. Html fail Lisatakse php-ga.
+* navigatsiooniriba js kood html-ist välja. Html fail Lisatakse php-ga.
 
 Testitud WGA 2.0 AA, HTML5 ja CSS kehtivust ja valideerimisvigu ei esinenud lehekülgedel:
 
