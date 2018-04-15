@@ -7,7 +7,7 @@ Lisatud võimalus logida sisse kasutades Smart-ID. Paraku on selle võimaluse re
 ### AJAX kasutamine, XML ja JSON. Leheosade hilisem laadimine
 Varasemalt loodud tooltipi tekst on AJAX ja XML kasutades muudetud hilisemalt laetavaks. Esmakordsel küsimärgile liigutamisel laetakse tooltipi sisu ära ja järgmisel kordadel on see juba olemas (mitte bookmark).
 
-###Datapush
+### Datapush
 Statistika lehele pushitakse nende kasutajate nimed, kes lehele sisse logisid.
 
 ### Jooksvad võtted
