@@ -2,6 +2,7 @@
 Lisatud html atribuut keel, meta tagiga lehe kirjeldus ja võtmesõnad. Kohendatud <title> tag, lingid. Html elementidele lisatud schema.org atribuute.
 
 ### Autentimine (Smart ID) 
+Lisatud võimalus logida sisse kasutades Smart-ID. Paraku on selle võimaluse reaalne kasutamine tasuline, mistõttu saab vaid teoreetiliselt logimissüsteemi kirjeldada. Logida saab sisse, kui sisestada enda isikukood, kuid hetkel on rakendus seadistatud ainult Smart-ID enda poolt ülesseatud DEMO testkeskkonnaga, kus on puudu tavaisikute sertifikaadid. Testimiseks on Smart-ID poolt antud ka testkasutajaid (testisikukoodidega), kuid on spetsifitseeritud, et ka need testkasutajad ei tööta DEMO keskkonna kasutamiseks.
 
 ### AJAX kasutamine
 
