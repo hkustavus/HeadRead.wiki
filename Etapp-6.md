@@ -2,7 +2,7 @@
 
 Testimisel on kasutatud fiktiivset Facebooki kasutajat.
 
-[Testide raport](http://htmlpreview.github.com/?https://github.com/hounapuu/HeadRead/blob/master/automaattestid/Test%20Results%20-%20RunTests.html)
+[Testide raport](https://rawgit.com/hounapuu/HeadRead/master/automaattestid/Test%20Results%20-%20RunTests.html)
 
 * pageNavigationNotLoggedInTest
 
