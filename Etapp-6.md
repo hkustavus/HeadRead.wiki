@@ -40,4 +40,37 @@ Peale keelevahetust kontrollitakse veebilehe sisu.
 ### Jõudlustestid
 Testimiseks kasutati Apache JMeter (4.0 r1823414).
 Jõudlustestid sooritati neljas iteratsioonis järgnevatel failidel (http://46.101.78.158.. lähtuvalt):
-![Testitud failid](https://imgur.com/w7tAPib)
+
+![Testitud failid](https://i.imgur.com/w7tAPib.jpg)
+
+**Esimene iteratsioon**
+* Kasutajate arv: 20
+* Periood: 10 sekundi tagant
+* Teostuste arv: 100
+
+**Tulemus**
+
+![Esimese iteratsiooni tulemus](https://i.imgur.com/kwl3ANp.jpg)
+
+![Esimese iteratsiooni response time](https://i.imgur.com/TN4uLPO.jpg)
+
+
+**Teine iteratsioon**
+* Kasutajate arv: 100
+* Periood: 5 sekundi tagant
+* Teostuste arv: 100
+
+![Teise iteratsiooni tulemus](https://i.imgur.com/L6wbqEW.jpg)
+
+![Teise iteratsiooni response time](https://i.imgur.com/SX8N0IY.jpg)
+
+**Kolmas iteratsioon**
+* Kasutajate arv: 20
+* Periood: 10 sekundi tagant
+* Teostuste arv: 100
+
+**Neljas itratsioon**
+* Kasutajate arv: 100
+* Periood: 5 sekundi tagant
+* Teostuste arv: 100
+
