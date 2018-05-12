@@ -68,7 +68,7 @@ Keskmine response time jäi alla 350 ms, mis on antud rakenduse jaoks hetkel tä
 ![Teise iteratsiooni response time](https://i.imgur.com/SX8N0IY.jpg)
 
 **Analüüs**
-Rohkem koormava jõudlustesti läbi viimiseks suurendasime kasutajate arvu 100-le ning vähendasime teostusperioodi 10-lt sekundilt 5-le. Tulemusena keskmine response time ei muutunud, kuigi max response time peaaegu kahekordistus mõnel failil (nt statistics.php, contact.php). Ka keskmine standardhälve ei muutunud oluliselt, mis viitab sellele, et rakendus suudab ka suuremat hulka päringuid käsitleda. Et rakenduse jõudlust suurendada, tuleks optimeerida failisuurusi väiksemaks (nt piltide kom
+Rohkem koormava jõudlustesti läbi viimiseks suurendasime kasutajate arvu 100-le ning vähendasime teostusperioodi 10-lt sekundilt 5-le. Tulemusena keskmine response time ei muutunud, kuigi max response time peaaegu kahekordistus mõnel failil (nt statistics.php, contact.php). Ka keskmine standardhälve ei muutunud oluliselt, mis viitab sellele, et rakendus suudab ka suuremat hulka päringuid käsitleda. Et rakenduse jõudlust suurendada, tuleks optimeerida failisuurusi väiksemaks (nt image compression) ja minimiseerida CSS-faili.
 
 **Kolmas iteratsioon**
 * Kasutajate arv: 20
