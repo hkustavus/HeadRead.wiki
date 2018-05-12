@@ -54,6 +54,9 @@ Jõudlustestid sooritati neljas iteratsioonis järgnevatel failidel (http://46.1
 
 ![Esimese iteratsiooni response time](https://i.imgur.com/TN4uLPO.jpg)
 
+**Analüüs**
+Keskmine response time jäi alla 350 ms, mis on antud rakenduse jaoks hetkel täiesti sobilik. Kõige kauem response time esines user.php ja statistics.php failil, mis on mõistetav, sest seal toimub võrreldes teiste lehtedega palju andmebaasiga suhtlust. Keskmiselt kõige suurem vastuse maht kuulub qm.png failile, (millega muidu seostub ka AJAX ning hilisem laadimine). 
+
 
 **Teine iteratsioon**
 * Kasutajate arv: 100
@@ -63,6 +66,9 @@ Jõudlustestid sooritati neljas iteratsioonis järgnevatel failidel (http://46.1
 ![Teise iteratsiooni tulemus](https://i.imgur.com/L6wbqEW.jpg)
 
 ![Teise iteratsiooni response time](https://i.imgur.com/SX8N0IY.jpg)
+
+**Analüüs**
+Rohkem koormava jõudlustesti läbi viimiseks suurendasime kasutajate arvu 100-le ning vähendasime teostusperioodi 10-lt sekundilt 5-le. Tulemusena keskmine response time ei muutunud, kuigi max response time peaaegu kahekordistus mõnel failil (nt statistics.php, contact.php). Ka keskmine standardhälve ei muutunud oluliselt, mis viitab sellele, et rakendus suudab ka suuremat hulka päringuid käsitleda. Et rakenduse jõudlust suurendada, tuleks optimeerida failisuurusi väiksemaks (nt piltide kom
 
 **Kolmas iteratsioon**
 * Kasutajate arv: 20
