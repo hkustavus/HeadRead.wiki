@@ -36,3 +36,8 @@ Kontrollitakse, kas tegevus annab vastavad dialoogiaknad. Eduka pildi ülelaadim
 * languageSwitchTest
 
 Peale keelevahetust kontrollitakse veebilehe sisu.
+
+### Jõudlustestid
+Testimiseks kasutati Apache JMeter (4.0 r1823414).
+Jõudlustestid sooritati neljas iteratsioonis järgnevatel failidel (http://46.101.78.158.. lähtuvalt):
+![Testitud failid](https://imgur.com/w7tAPib)
