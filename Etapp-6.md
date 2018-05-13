@@ -77,16 +77,33 @@ Optimiseerimise käigus töödeldi ümber lehed index.php ja contact.php. Iga le
 
 **Enne optimiseerimist**
 
-![Mobiilivaade enne optimiseerimist](https://i.imgur.com/VHI7rbC)
-![Töölauavaade enne optimiseerimist](https://i.imgur.com/sezpyxX)
+![Mobiilivaade enne optimiseerimist](https://i.imgur.com/VHI7rbC.jpg)
+![Töölauavaade enne optimiseerimist](https://i.imgur.com/sezpyxX.jpg)
 
 **Optimiseeritavad kohad**
-![1](https://i.imgur.com/us8CQPs)
-![2](https://i.imgur.com/0YfIFvZ)
-![3](https://i.imgur.com/0YfIFvZ)
+![1](https://i.imgur.com/us8CQPs.jpg)
+![2](https://i.imgur.com/0YfIFvZ.jpg)
+![3](https://i.imgur.com/UswouHu.jpg)
 
 **Peale optimiseerimist**
 
-![Mobiilivaade peale optimiseerimist](https://i.imgur.com/mHgJJjE)
-![Töölauavaade peale optimiseerimist](https://i.imgur.com/oWiXiut)
+![Mobiilivaade peale optimiseerimist](https://i.imgur.com/mHgJJjE.jpg)
+![Töölauavaade peale optimiseerimist](https://i.imgur.com/oWiXiut.jpg)
+
+**contact.php**
+
+**Enne optimiseerimist**
+
+![Mobiilivaade enne optimiseerimist](https://i.imgur.com/OhZgAzh.jpg)
+
+**Optimiseeritavad kohad**
+![1](https://i.imgur.com/hvMRBSm.jpg)
+![2](https://i.imgur.com/nzjUF7p.jpg)
+
+**Peale optimiseerimist**
+
+![Mobiilivaade peale optimiseerimist](https://i.imgur.com/oSQNsAR.jpg)
+
+**Analüüs:**
+Mõlemal lehel eemaldati render-blocking Javascript.
 
