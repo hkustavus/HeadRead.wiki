@@ -105,5 +105,5 @@ Optimiseerimise käigus töödeldi ümber lehed index.php ja contact.php. Iga le
 ![Mobiilivaade peale optimiseerimist](https://i.imgur.com/oSQNsAR.jpg)
 
 **Analüüs:**
-Mõlemal lehel eemaldati render-blocking Javascript.
+Mõlemal lehel eemaldati render-blocking Javascript. Muud muudatused ei läinud käiku, kuna siis oli juba saavutatud püstitatud eesmärk (saada skoor 85+).
 
