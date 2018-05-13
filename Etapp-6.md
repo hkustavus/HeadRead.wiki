@@ -70,13 +70,23 @@ Keskmine response time jäi alla 350 ms, mis on antud rakenduse jaoks hetkel tä
 **Analüüs:**
 Rohkem koormava jõudlustesti läbi viimiseks suurendasime kasutajate arvu 100-le ning vähendasime teostusperioodi 10-lt sekundilt 5-le. Tulemusena keskmine response time ei muutunud, kuigi max response time peaaegu kahekordistus mõnel failil (nt statistics.php, contact.php). Ka keskmine standardhälve ei muutunud oluliselt, mis viitab sellele, et rakendus suudab ka suuremat hulka päringuid käsitleda. Et rakenduse jõudlust suurendada, tuleks optimeerida failisuurusi väiksemaks (nt image compression) ja minimiseerida CSS-faili.
 
-**Kolmas iteratsioon**
-* Kasutajate arv: 20
-* Periood: 10 sekundi tagant
-* Teostuste arv: 100
+### Optimiseerimine
+Optimiseerimise käigus töödeldi ümber lehed index.php ja contact.php. Iga lehe optimiseerimise eesmärgiks oli saada PageSpeed skooriks vähemalt 85 (või siis Good tulemus).
 
-**Neljas itratsioon**
-* Kasutajate arv: 100
-* Periood: 5 sekundi tagant
-* Teostuste arv: 100
+**index.php**
+
+**Enne optimiseerimist**
+
+![Mobiilivaade enne optimiseerimist](https://i.imgur.com/VHI7rbC)
+![Töölauavaade enne optimiseerimist](https://i.imgur.com/sezpyxX)
+
+**Optimiseeritavad kohad**
+![1](https://i.imgur.com/us8CQPs)
+![2](https://i.imgur.com/0YfIFvZ)
+![3](https://i.imgur.com/0YfIFvZ)
+
+**Peale optimiseerimist**
+
+![Mobiilivaade peale optimiseerimist](https://i.imgur.com/mHgJJjE)
+![Töölauavaade peale optimiseerimist](https://i.imgur.com/oWiXiut)
 
